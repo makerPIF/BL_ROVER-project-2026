@@ -1,3 +1,4 @@
+![Uploading AA12V_탐사로버_배선도.png…]()
 # AA-12V 탐사로버 GCS (VER3) 사용 설명서
 
 **PUMPKIN IDEA FACTORY MAKERSPACE · SRC 탐사로버 관제 프로그램**
