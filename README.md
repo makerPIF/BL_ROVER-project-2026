@@ -1,4 +1,5 @@
-![Uploading AA12V_탐사로버_배선도.png…]()
+<img width="4000" height="2840" alt="AA12V_탐사로버_배선도" src="https://github.com/user-attachments/assets/dd34a6a0-5f5e-4776-8a69-04d26b2a0ea8" />
+
 # AA-12V 탐사로버 GCS (VER3) 사용 설명서
 
 **PUMPKIN IDEA FACTORY MAKERSPACE · SRC 탐사로버 관제 프로그램**
